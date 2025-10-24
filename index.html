@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Truck Safety Signs – For Sale</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Truck Safety Signs</h1>
+    <p>Durable, high-visibility signs to keep your rig and everyone around it safe.</p>
+  </header>
+
+  <main class="wrap grid">
+    <article class="card">
+      <img src="truck pictures/do-not-pass-on-right.jpeg" alt="Do Not Pass On Right sign" />
+      <div class="card-content">
+        <h2>“DO NOT PASS ON RIGHT” Sign</h2>
+        <p>Clear instruction to deter risky overtakes on your right side.</p>
+        <p class="price">$24.99</p>
+        <a class="button" href="#order">Order Now</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="truck pictures/do-not-linger-warning.jpeg" alt="Yellow warning sign: Do not linger around this vehicle or match its speed." />
+      <div class="card-content">
+        <h2>“DO NOT LINGER” Warning Placard</h2>
+        <p>High-contrast yellow warning to keep tailgaters back and blind spots clear.</p>
+        <p class="price">$27.99</p>
+        <a class="button" href="#order">Order Now</a>
+      </div>
+    </article>
+  </main>
+
+  <section id="order" class="wrap order-section">
+    <h2>Place Your Order</h2>
+    <p>Fill out the form below. We’ll confirm by email.</p>
+
+    <!-- replace with your real Formspree URL -->
+    <form action="https://formspree.io/f/yourFormID" method="POST" target="_self">
+      <input type="hidden" name="_next" value="thankyou.html" />
+
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" required />
+
+      <label for="email">Email Address</label>
+      <input id="email" name="_replyto" type="email" required />
+
+      <label for="product">Select Product</label>
+      <select id="product" name="product" required>
+        <option value="">--Choose a sign--</option>
+        <option value="Do Not Pass On Right">Do Not Pass On Right</option>
+        <option value="Do Not Linger Warning">Do Not Linger Warning</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input id="quantity" name="quantity" type="number" min="1" max="100" required />
+
+      <label for="message">Additional Notes</label>
+      <textarea id="message" name="message" rows="4" placeholder="Size, reflective option, special requests…"></textarea>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    © <span id="y"></span> RoadSafe Signs. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
